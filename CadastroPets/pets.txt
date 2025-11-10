@@ -1,0 +1,10 @@
+Thor;Labrador;Cachorro;2018;Carlos Silva;11987654321;150,00
+Mia;Persa;Gato;2020;Ana Souza;11976543210;120,00
+Rex;Pitbull;Cachorro;2017;Marcos Oliveira;11965432109;180,00
+Luna;Shih Tzu;Cachorro;2019;Beatriz Mendes;11954321098;130,00
+Tom;SRD;Gato;2021;José Santos;11943210987;90,00
+Bob;Golden Retriever;Cachorro;2016;Paula Fernandes;11932109876;200,00
+Nina;Poodle;Cachorro;2022;Fernando Costa;11921098765;110,00
+Simba;Siames;Gato;2019;Aline Pereira;11910987654;100,00
+Max;Bulldog;Cachorro;2015;Roberto Lima;11909876543;170,00
+Mel;Beagle;Cachorro;2023;Sandra Rocha;11908765432;140,00

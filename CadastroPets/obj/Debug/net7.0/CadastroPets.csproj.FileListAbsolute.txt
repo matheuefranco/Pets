@@ -1,0 +1,14 @@
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.GeneratedMSBuildEditorConfig.editorconfig
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.AssemblyInfoInputs.cache
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.AssemblyInfo.cs
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.csproj.CoreCompileInputs.cache
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\bin\Debug\net7.0\CadastroPets.exe
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\bin\Debug\net7.0\CadastroPets.deps.json
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\bin\Debug\net7.0\CadastroPets.runtimeconfig.json
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\bin\Debug\net7.0\CadastroPets.dll
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\bin\Debug\net7.0\CadastroPets.pdb
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.dll
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\refint\CadastroPets.dll
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.pdb
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\CadastroPets.genruntimeconfig.cache
+D:\mef\IF\Linguagem I\Semana 11 - Atividade Pré-Prova\Modelos\Pets\CadastroPets\obj\Debug\net7.0\ref\CadastroPets.dll
